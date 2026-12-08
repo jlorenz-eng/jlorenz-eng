@@ -11,7 +11,6 @@ I also work in industrial software development. This includes the development of
 - **Autonomous systems:** mission execution and subsystem coordination
 - **Software architecture:** modular, extensible and reusable components. I mean everyone likes a good architecture ;)
 - **Embedded and industrial software:** C/C++, C#, Python and build systems
-- **Formal methods:** behavioral specification, model-driven development and verification
 
 ## Projects and academic work
 
@@ -30,12 +29,6 @@ I also work in industrial software development. This includes the development of
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat&logo=cmake&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logoColor=white)
-
-## Beyond the Code
-
-Haru, my supervisor 🐈
-
-<img src="mietz.jpg" alt="Haru, my cat" width="300">
 
 ## Contact
 
